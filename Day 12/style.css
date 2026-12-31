@@ -1,0 +1,133 @@
+:root {
+--blue: #2733c9;
+--pink: #ff93c9;
+--yellow: #ffe45c;
+--ink: #15122e;
+--paper: #eef0ff;
+--display: "Bricolage Grotesque", "Trebuchet MS", sans-serif;
+--body: "Instrument Sans", "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+background: var(--paper);
+color: var(--ink);
+font: 1.05rem/1.65 var(--body);
+}
+
+/* Header: the front of the sleeve */
+header {
+background: var(--blue);
+color: var(--paper);
+padding: 2rem max(1.25rem, calc(50% - 30rem)) 0;
+}
+
+h1 {
+font: 800 clamp(3.2rem, 13vw, 8.5rem)/0.9 var(--display);
+letter-spacing: -0.03em;
+padding: 2rem 0;
+}
+
+/* Nav: tabs poking out of the sleeve */
+nav { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+nav a {
+background: var(--yellow);
+color: var(--ink);
+font-weight: 600;
+text-decoration: none;
+padding: 0.6rem 1.2rem;
+border-radius: 12px 12px 0 0;
+}
+nav a:hover { background: var(--pink); }
+
+a { color: var(--blue); }
+a:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
+
+main { max-width: 62rem; margin: 0 auto; padding: 0 1.25rem; }
+section { padding: 3.5rem 0; }
+section + section { border-top: 3px solid var(--ink); }
+
+h2, h3 {
+font: 800 clamp(1.8rem, 5vw, 2.8rem)/1.1 var(--display);
+margin-bottom: 1.5rem;
+}
+
+p { max-width: 36rem; margin-bottom: 1rem; }
+
+/* About: your portrait as a vinyl record */
+figure {
+display: grid;
+grid-template-columns: 18rem 1fr;
+column-gap: 3rem;
+align-content: start;
+}
+
+figure img {
+grid-column: 1;
+grid-row: 1 / span 4;
+width: 18rem;
+height: 18rem;
+object-fit: cover;
+border-radius: 50%;
+border: 14px solid var(--ink);
+box-shadow: 0 0 0 5px #3a355c, 0 0 0 12px var(--ink);
+transition: transform 1.2s ease;
+}
+figure img:hover { transform: rotate(360deg); }
+
+figure figcaption,
+figure p { grid-column: 2; }
+
+figcaption {
+font: 500 1.4rem var(--display);
+color: var(--blue);
+margin-bottom: 0.75rem;
+}
+
+p b {
+font: 800 1.6rem/1.25 var(--display);
+background: linear-gradient(transparent 60%, var(--pink) 60%);
+}
+
+/* Skills and other lists: colourful stickers */
+ul {
+list-style: none;
+display: flex;
+flex-wrap: wrap;
+gap: 0.8rem;
+}
+
+li {
+background: var(--yellow);
+border: 2px solid var(--ink);
+border-radius: 999px;
+padding: 0.5rem 1.1rem;
+font-weight: 600;
+}
+li:nth-child(3n + 2) { background: var(--pink); }
+li:nth-child(3n) { background: var(--blue); color: var(--paper); }
+li a { color: inherit; }
+
+footer {
+background: var(--ink);
+color: var(--paper);
+text-align: center;
+padding: 2rem 1.25rem;
+}
+footer a { color: var(--yellow); }
+footer p { margin-inline: auto; }
+
+/* Phones */
+@media (max-width: 700px) {
+figure { display: block; text-align: center; }
+figure img { width: 14rem; height: 14rem; margin: 12px auto 2rem; }
+figure p { margin-inline: auto; text-align: left; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+html { scroll-behavior: auto; }
+figure img { transition: none; }
+}
