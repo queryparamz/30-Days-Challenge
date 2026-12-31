@@ -1,0 +1,49 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; color: #14213d; background: #fff; }
+main { max-width: 40rem; margin: auto; padding: 1rem; }
+section { min-height: 80vh; }
+
+/* Sticky: scrolls normally, then sticks at the top */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem;
+  background-color: #0b2a6b; /* stops content showing through */
+}
+.navbar a { color: #fff; }
+
+.box { padding: 1rem; background: #dbe6ff; }
+
+/* Relative: offset from its normal place; the old space stays reserved */
+.moved { position: relative; top: 20px; left: 30px; }
+
+/* Absolute inside a relative parent */
+.card { position: relative; padding: 1rem; border: 2px solid #0b2a6b; }
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 0 0.6rem;
+  background: #ffc857;
+}
+
+/* Overlap problem: without z-index, .behind covers .front */
+.layer { width: 14rem; padding: 2rem 1rem; }
+.front { position: relative; z-index: 2; background: #ffc857; } /* fix: delete z-index to see the bug */
+.behind { position: relative; z-index: 1; margin-top: -2rem; background: #dbe6ff; }
+
+/* Fixed: stays put relative to the screen */
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  background: #0b2a6b;
+  color: #fff;
+  text-decoration: none;
+}
