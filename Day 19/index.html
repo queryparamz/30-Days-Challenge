@@ -8,15 +8,12 @@
 </head>
 <body>
 
-</body>
-</html>
-
 <header class="header">
   <nav class="nav">
     <a href="#home" class="nav-logo">Denar Vogue</a>
     <ul class="nav-links">
-      <li><a href="#services">Services</a></li>
       <li><a href="#collections">Collections</a></li>
+      <li><a href="#gallery">Gallery</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -33,22 +30,55 @@
   <h2 class="section-title">Our Collections</h2>
   <div class="cards">
     <article class="card">
-      <img src="images/ready-to-wear.jpg" alt="Model in a Denar Vogue ready-to-wear outfit">
+      <img src="images/gallery/gallery-1.jpg" alt="Man in a burgundy agbada">
       <h3>Ready-to-Wear</h3>
       <p>Suits, blazers, pants and kaftans for every day.</p>
     </article>
     <article class="card">
-      <img src="images/couture.jpg" alt="Denar Vogue couture wedding gown">
+    <img src="images/gallery/gallery-2.jpg" alt="Man in a black agbada">
       <h3>Couture</h3>
       <p>Made-to-measure wedding gowns, aso ebi and agbada.</p>
     </article>
     <article class="card">
-      <img src="images/avant-garde.jpg" alt="Model in a Denar Vogue avant-garde design">
+      <img src="images/gallery/gallery-3.jpg" alt="Man in a burgundy agbada holding a cane">
       <h3>Avant-Garde</h3>
       <p>Bold, experimental pieces that stand out.</p>
     </article>
   </div>
 </section>
+
+<section class="gallery" id="gallery">
+  <h2 class="section-title">Gallery</h2>
+  <div class="gallery-grid">
+    <img src="images/gallery/gallery-1.jpg" alt="Man in a burgundy agbada">
+    <img src="images/gallery/gallery-2.jpg" alt="Man in a black agbada">
+    <img src="images/gallery/gallery-3.jpg" alt="Man in a burgundy agbada holding a cane">
+    <img src="images/gallery/gallery-4.jpg" alt="Woman in a champagne gown with a sculpted shoulder">
+    <img src="images/gallery/gallery-5.jpg" alt="Man in a green agbada with a cane">
+    <img src="images/gallery/gallery-6.jpg" alt="Man in a black embroidered agbada">
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Start Your Order</h2>
+  <form class="form">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="message">What would you like made?</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit" class="btn">Send enquiry</button>
+  </form>
+</section>
+
+<footer class="footer">
+  <p>&copy; © 2027 Denar Vogue. All rights reserved.</p>
+</footer>
 
 </main>
 </body>
